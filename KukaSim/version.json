@@ -1,0 +1,21 @@
+{
+  "assetName": "KukaSim-0.8.0-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.0/KukaSim-0.8.0-win-x64.zip",
+  "exePath": "KukaSim.exe",
+  "exeSha256": "fdfb0e743a7ee420522a63ab9c52b5b55ab62f119467ce2bb7d69ceb00010097",
+  "exeSizeBytes": 65183376,
+  "keyId": "kuka-sim-release-2026",
+  "platform": "windows-x64",
+  "published": true,
+  "releaseNotes": {
+    "en": "First release.\n- KukaSim: open WorkVisual projects and archives, run KRL, jog and teach, 3D view, EthernetKRL, Y200\n- PlcEmulator: Mitsubishi Q 3E protocol (ASCII, binary)\n- Y200Client: I/O control and current position",
+    "ko": "첫 배포입니다.\n- KukaSim: WorkVisual 프로젝트와 아카이브를 열어 KRL 실행, 조그와 티칭, 3D, EthernetKRL, Y200\n- PlcEmulator: 미쯔비시 Q 3E 프로토콜(ASCII, 바이너리)\n- Y200Client: I/O 조작과 현재 위치 표시"
+  },
+  "releaseTag": "v0.8.0",
+  "schemaVersion": 1,
+  "sha256": "4719c29f6045ccda161a165eece7b91b6d60bf30ed19c02864172d842c675ca8",
+  "signatureAlgorithm": "ecdsa-p256-sha256",
+  "sizeBytes": 59608512,
+  "version": "0.8.0",
+  "signature": "39ad57404d2885f317c1269970b322a262e2f2a07efae0410431db6ec434fd3aa22bf34cf001c5583a3e297719090dbb650040ec20ceb4f2856befaf93a8fce0"
+}
