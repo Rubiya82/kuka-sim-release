@@ -1,0 +1,21 @@
+{
+  "assetName": "Y200Client-0.8.0-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.0/Y200Client-0.8.0-win-x64.zip",
+  "exePath": "Y200Client.exe",
+  "exeSha256": "1e5622defb235335a4883641ad8955b1cdb98323568653a8f652a5077c316efb",
+  "exeSizeBytes": 61927232,
+  "keyId": "kuka-sim-release-2026",
+  "platform": "windows-x64",
+  "published": true,
+  "releaseNotes": {
+    "en": "First release.\n- KukaSim: open WorkVisual projects and archives, run KRL, jog and teach, 3D view, EthernetKRL, Y200\n- PlcEmulator: Mitsubishi Q 3E protocol (ASCII, binary)\n- Y200Client: I/O control and current position",
+    "ko": "첫 배포입니다.\n- KukaSim: WorkVisual 프로젝트와 아카이브를 열어 KRL 실행, 조그와 티칭, 3D, EthernetKRL, Y200\n- PlcEmulator: 미쯔비시 Q 3E 프로토콜(ASCII, 바이너리)\n- Y200Client: I/O 조작과 현재 위치 표시"
+  },
+  "releaseTag": "v0.8.0",
+  "schemaVersion": 1,
+  "sha256": "8f2ba27305a11f81e0a3bcfb60222792f3052860bc2ac1dc33527e79c2ac45be",
+  "signatureAlgorithm": "ecdsa-p256-sha256",
+  "sizeBytes": 56445222,
+  "version": "0.8.0",
+  "signature": "5f5d25108c89ae137b3a1a00d71f005091983dedb4dc491abe1cb43096be457b0afeadffbb304b713171a9bd8a7902f5c7520b480776206a4f9afd309f0815d1"
+}
