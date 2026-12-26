@@ -1,21 +1,21 @@
 {
-  "assetName": "KukaSim-0.8.2-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.2/KukaSim-0.8.2-win-x64.zip",
+  "assetName": "KukaSim-0.8.3-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.3/KukaSim-0.8.3-win-x64.zip",
   "exePath": "KukaSim.exe",
-  "exeSha256": "dca56d60840b9c422f614c675f5e76c8d49c65a63f1437fe29cc3e9e5b455d06",
-  "exeSizeBytes": 65352593,
+  "exeSha256": "e3c64efdd93d47422b4c66b2949ec5ebd81c389a61af3f371801a57632878201",
+  "exeSizeBytes": 65352660,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Fixed TRIGGER outputs being overwritten by the next value before a PLC could see them.\n- Fixed TRIGGERs that fire together running in reverse order.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- TRIGGER가 켠 출력이 바로 다음 값에 덮여 PLC에 보이지 않던 문제를 고쳤습니다.\n- 함께 걸린 TRIGGER가 거꾸로 실행되던 문제를 고쳤습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Fixed new EthernetKRL connections sometimes being reported as lost when reopened right after closing.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- EthernetKRL 접속을 끊고 바로 다시 접속하면 새 접속이 끊긴 것으로 표시될 수 있던 문제를 고쳤습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.2",
+  "releaseTag": "v0.8.3",
   "schemaVersion": 1,
-  "sha256": "bd7e477b569b4e114a9c04ad2f00189fcb0e1ec7ddffcf0c7b51bc9c6ea04eff",
+  "sha256": "a41d7cbb9e11b956c5d8ece69a0ed323d4aa4a8c17fe35bc575111356a58a1eb",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 59775761,
-  "version": "0.8.2",
-  "signature": "f91d7508077e6f0c2b8956b7aee9af722201d9d676930d182fd90481c5bc4ceec4ce3662d4fa677cef754f53f40b9767ce4e0b37e0d0aa46d2ad41272abe08fb"
+  "sizeBytes": 59775782,
+  "version": "0.8.3",
+  "signature": "a1fdd68ee8cff8a664ca65b9476cd5bcace0883f0e4cf7cc0c3fb986e8c8cec7f98f3461983f04fd7cdd65d21a28d661904c9363d32a9c40797dac3c28870110"
 }
