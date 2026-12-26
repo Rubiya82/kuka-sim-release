@@ -1,21 +1,21 @@
 {
-  "assetName": "PlcEmulator-0.8.0-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.0/PlcEmulator-0.8.0-win-x64.zip",
+  "assetName": "PlcEmulator-0.8.1-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.1/PlcEmulator-0.8.1-win-x64.zip",
   "exePath": "PlcEmulator.exe",
-  "exeSha256": "c40444e415b47e90ab0f8133b37defb2b2802d394a00f91b585409147061f9a8",
-  "exeSizeBytes": 61785080,
+  "exeSha256": "4287459f2056efde6b0b542242710f9b417fef27b5f6fca799fa360b4625e760",
+  "exeSizeBytes": 61785093,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "First release.\n- KukaSim: open WorkVisual projects and archives, run KRL, jog and teach, 3D view, EthernetKRL, Y200\n- PlcEmulator: Mitsubishi Q 3E protocol (ASCII, binary)\n- Y200Client: I/O control and current position",
-    "ko": "첫 배포입니다.\n- KukaSim: WorkVisual 프로젝트와 아카이브를 열어 KRL 실행, 조그와 티칭, 3D, EthernetKRL, Y200\n- PlcEmulator: 미쯔비시 Q 3E 프로토콜(ASCII, 바이너리)\n- Y200Client: I/O 조작과 현재 위치 표시"
+    "en": "KukaSim\n- Existing Y200 clients that use Y200Clnt.dll now connect without changes.\n- Choose the OfficeLite or iiQWorks.Sim data layout on the Y200 tab.\n- Fixed the SPS stopping in some KSS 8.7 projects.\n- Added KR 10 R900-2 with its 3D model.\n\nY200Client\n- Added buttons that fill in the OfficeLite or iiQWorks.Sim data layout.\n\nPlcEmulator\n- No functional changes.",
+    "ko": "KukaSim\n- Y200Clnt.dll을 쓰는 기존 Y200 클라이언트가 수정 없이 접속됩니다.\n- Y200 탭에서 데이터 배치를 OfficeLite와 iiQWorks.Sim 중에 고를 수 있습니다.\n- 일부 KSS 8.7 프로젝트에서 SPS가 멈추던 문제를 고쳤습니다.\n- KR 10 R900-2와 3D 모델을 추가했습니다.\n\nY200Client\n- 데이터 배치를 OfficeLite나 iiQWorks.Sim 값으로 채우는 단추를 추가했습니다.\n\nPlcEmulator\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.0",
+  "releaseTag": "v0.8.1",
   "schemaVersion": 1,
-  "sha256": "774ce3be0366fff6635dd0523766027294afdefc0a7e82b8e5c16db167ec7f55",
+  "sha256": "03f6334757a1221eb4bc3873e6ec4004bc3078c6f0201977913eb071eb3f4495",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56303088,
-  "version": "0.8.0",
-  "signature": "5c26b1c206b68c89ae04230b1023f6fd65907a1262bce30cffe590872a35e7aa3374544cf661b1fd35469c8ae078a7fd4cec391997be5a45732909ebc34cbb79"
+  "sizeBytes": 56303092,
+  "version": "0.8.1",
+  "signature": "f8fa2ac0ce62f2487f4417351c63fbe585f1f3afe5f754eab82897efa94c2f16411861a540ff467113f2c0a92f19ae1e23e75f4c8fa015945e4c5a53e9ec3c98"
 }
