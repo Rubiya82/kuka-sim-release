@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.9-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.9/Y200Client-0.8.9-win-x64.zip",
+  "assetName": "Y200Client-0.8.10-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.10/Y200Client-0.8.10-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "442a1a6a260b32e51986255a4d641313b82000bc4bbf295665f63423ea585fd4",
-  "exeSizeBytes": 61929957,
+  "exeSha256": "18d17e7c6a9930a2b7544f9e13a27bf3284d9ab7d1b70793d8ec1ee7b5fc2ea5",
+  "exeSizeBytes": 61930044,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Added a tools and equipment tab: place STL files, boxes and cylinders in the 3D view as the tool or as surrounding equipment.\n- When the robot, tool or equipment collide, they turn red and the robot stops. After acknowledging, you can jog out while still in contact.\n- The layout is saved automatically per project and can be saved to a file to move it to another PC.\n- Collision checking is approximate. Do not use it as proof that real equipment is free of interference.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- 공구·설비 탭이 생겼습니다. STL 파일, 상자, 기둥을 공구나 주변 설비로 3D 화면에 놓을 수 있습니다.\n- 로봇, 공구, 설비가 부딪히면 빨갛게 표시하고 로봇을 멈춥니다. 확인한 뒤에는 닿은 채로도 조그로 빠져나올 수 있습니다.\n- 배치는 프로젝트마다 저절로 저장되고, 파일로 저장해 다른 PC로 옮길 수 있습니다.\n- 충돌 확인은 근사 계산입니다. 실제 설비의 간섭이 없다는 보증으로 쓰지 마세요.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Tools, equipment and parts can now be loaded from STEP files as well as STL.\n- Added a fit-to-flange window: it finds bolt circles and round faces automatically, and you can click a circle centre, a face, three points or a pin hole in 3D to mount the tool.\n- The tool centre point (TCP) can be picked in 3D and saved to a Tool number.\n- Parts are picked up, carried and released according to the gripper output ($OUT). A held part is included in collision checking.\n- Fixed objects resting exactly on a support being reported as a collision.\n- The exe grew from 65 MB to 93 MB because it now includes a CAD engine.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- 공구, 설비, 부품을 STL뿐 아니라 STEP 파일로도 넣을 수 있습니다.\n- 플랜지에 맞추기 창이 생겼습니다. 볼트 구멍이나 둥근 면을 자동으로 찾아 주고, 3D에서 원 중심, 면, 점 3개, 핀 구멍을 눌러 공구를 플랜지에 붙일 수 있습니다.\n- 공구 끝점(TCP)을 3D에서 눌러 Tool 번호에 저장할 수 있습니다.\n- 그리퍼 출력($OUT)에 따라 부품을 집어 옮기고 놓습니다. 쥔 부품도 충돌을 확인합니다.\n- 받침에 딱 맞게 놓인 물체를 충돌로 잘못 보던 문제를 고쳤습니다.\n- CAD 엔진이 들어가 exe가 65 MB에서 93 MB로 커졌습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.9",
+  "releaseTag": "v0.8.10",
   "schemaVersion": 1,
-  "sha256": "a33fe868ecd89a05f2df3eb92194b3d32e3abaffe71a852b49a2ce1ca434467e",
+  "sha256": "b1b6d262eae0585ba7a374f3f885d2827a58c860f8e623b1681c97073011fb87",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56447576,
-  "version": "0.8.9",
-  "signature": "52a88d7d3555bc2c1e2110e62d81ad50f7ffd92fdf880698272ab1b565a32fa262ba16d8ada2fbbf69d3ee8cb5abc737fa868c424aaaf6880cc62d829b997d00"
+  "sizeBytes": 56447641,
+  "version": "0.8.10",
+  "signature": "0dfb311cd9a6df91c35cdcbb70b3100d9beec65b41e0d597cfea6a6821b26e607d62fdd5197c679c39accb5d3043aa96afc7e9250a7bb014b11304de44baf0a7"
 }
