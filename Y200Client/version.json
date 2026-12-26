@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.8-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.8/Y200Client-0.8.8-win-x64.zip",
+  "assetName": "Y200Client-0.8.9-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.9/Y200Client-0.8.9-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "b25cfda34b2be2b722ba87d9b33805e24af3041cc99fc90ee64805f90914afea",
-  "exeSizeBytes": 61929917,
+  "exeSha256": "442a1a6a260b32e51986255a4d641313b82000bc4bbf295665f63423ea585fd4",
+  "exeSizeBytes": 61929957,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Added an analog I/O tab: set $ANIN between -10 and 10 V and watch $ANOUT. 10 V equals 1.0 in KRL.\n- The tool position is shown relative to both Base and World.\n- KRL can read and change the jog speed through $OV_JOG.\n- Programs can be duplicated in the navigator together with their points.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- 아날로그 I/O 탭이 생겼습니다. $ANIN을 -10~10 V로 바꾸고 $ANOUT을 볼 수 있습니다. 10 V가 KRL의 1.0입니다.\n- 공구 위치를 Base와 World 기준으로 함께 보여 줍니다.\n- KRL에서 $OV_JOG로 조그 속도를 읽고 바꿀 수 있습니다.\n- 내비게이터에서 프로그램과 그 점을 복제할 수 있습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Added a tools and equipment tab: place STL files, boxes and cylinders in the 3D view as the tool or as surrounding equipment.\n- When the robot, tool or equipment collide, they turn red and the robot stops. After acknowledging, you can jog out while still in contact.\n- The layout is saved automatically per project and can be saved to a file to move it to another PC.\n- Collision checking is approximate. Do not use it as proof that real equipment is free of interference.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- 공구·설비 탭이 생겼습니다. STL 파일, 상자, 기둥을 공구나 주변 설비로 3D 화면에 놓을 수 있습니다.\n- 로봇, 공구, 설비가 부딪히면 빨갛게 표시하고 로봇을 멈춥니다. 확인한 뒤에는 닿은 채로도 조그로 빠져나올 수 있습니다.\n- 배치는 프로젝트마다 저절로 저장되고, 파일로 저장해 다른 PC로 옮길 수 있습니다.\n- 충돌 확인은 근사 계산입니다. 실제 설비의 간섭이 없다는 보증으로 쓰지 마세요.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.8",
+  "releaseTag": "v0.8.9",
   "schemaVersion": 1,
-  "sha256": "ca087bf1cef36eb861391caa74b43973509700bc2a690a5907b0d4cc413eb188",
+  "sha256": "a33fe868ecd89a05f2df3eb92194b3d32e3abaffe71a852b49a2ce1ca434467e",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56447554,
-  "version": "0.8.8",
-  "signature": "6b4c8a1b8ef492a5266218ed5ffa893c6d1a4332eac0dd5113650e1133a5025a5894cb168c10d83ff4291061cb1c99dbc47815ce9aa8fbd627d03e6cabca26de"
+  "sizeBytes": 56447576,
+  "version": "0.8.9",
+  "signature": "52a88d7d3555bc2c1e2110e62d81ad50f7ffd92fdf880698272ab1b565a32fa262ba16d8ada2fbbf69d3ee8cb5abc737fa868c424aaaf6880cc62d829b997d00"
 }
