@@ -1,21 +1,21 @@
 {
-  "assetName": "PlcEmulator-0.8.7-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.7/PlcEmulator-0.8.7-win-x64.zip",
+  "assetName": "PlcEmulator-0.8.8-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.8/PlcEmulator-0.8.8-win-x64.zip",
   "exePath": "PlcEmulator.exe",
-  "exeSha256": "9e10fdc494ce451e7646cbeba20c30bf9e25dc8295e5fb016148417dc262a1f0",
-  "exeSizeBytes": 61785091,
+  "exeSha256": "f2432864927ad28088d9595dfd7f29f170765fc0b8dd5960e0d90e8b6a62d296",
+  "exeSizeBytes": 61785074,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- The SmartPAD now resembles the KR C4 smartPAD: a one-line status bar, a navigator with folders, message counts by type and white jog keys. Axis names turn green when jogging is possible.\n- Spline blocks can be created with an inline form, and SPL, SLIN and SCIRC points taught inside them.\n- Added inline forms for PULSE, SYN OUT, SYN PULSE and WAIT FOR with several conditions.\n- Lines can be copied and pasted. Pasting into another program brings the points along.\n- The jog increment is at the right end of the status bar, and the jog coordinate system is above the jog keys.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- SmartPAD 화면을 KR C4 smartPAD와 비슷한 모양으로 바꿨습니다. 한 줄 상태 표시줄, 폴더가 있는 내비게이터, 종류별 메시지 수, 흰색 조그 키가 있고, 조그할 수 있으면 축 이름이 초록색이 됩니다.\n- 스플라인 블록을 인라인 폼으로 만들고 그 안에 SPL, SLIN, SCIRC 점을 티칭할 수 있습니다.\n- PULSE, SYN OUT, SYN PULSE와 조건이 여럿인 WAIT FOR 폼을 추가했습니다.\n- 줄을 복사해 붙여 넣을 수 있습니다. 다른 프로그램에 넣으면 점도 함께 옮깁니다.\n- 조그 거리는 상태 표시줄 오른쪽 끝에서, 조그 좌표계는 조그 키 위쪽에서 고릅니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Added an analog I/O tab: set $ANIN between -10 and 10 V and watch $ANOUT. 10 V equals 1.0 in KRL.\n- The tool position is shown relative to both Base and World.\n- KRL can read and change the jog speed through $OV_JOG.\n- Programs can be duplicated in the navigator together with their points.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- 아날로그 I/O 탭이 생겼습니다. $ANIN을 -10~10 V로 바꾸고 $ANOUT을 볼 수 있습니다. 10 V가 KRL의 1.0입니다.\n- 공구 위치를 Base와 World 기준으로 함께 보여 줍니다.\n- KRL에서 $OV_JOG로 조그 속도를 읽고 바꿀 수 있습니다.\n- 내비게이터에서 프로그램과 그 점을 복제할 수 있습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.7",
+  "releaseTag": "v0.8.8",
   "schemaVersion": 1,
-  "sha256": "de15c1067de590e32d9efe09f90c2661fe039ed87312edc5f77c237454ad32b7",
+  "sha256": "f0c34416e502fe729357e95feaac3a68ff1a4a0760605099a496e8038985482e",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56303058,
-  "version": "0.8.7",
-  "signature": "bcd9fd4776a0c8eb0b2f1442c6a147230675d2d53ab3b19cee782315f8252d835597c3414a89ce61604c9f56f2e7f107f7b42d5b657cb8629b12563a9e95737c"
+  "sizeBytes": 56303048,
+  "version": "0.8.8",
+  "signature": "82036a7a091c672edd7ef8176ba0091612cc57ce511ceffd30e5cdfd942878c72ee332f23166adaba167457dc3da7fb935358275a4b9512f4257d9bd4c5a9454"
 }
