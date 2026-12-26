@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.3-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.3/Y200Client-0.8.3-win-x64.zip",
+  "assetName": "Y200Client-0.8.4-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.4/Y200Client-0.8.4-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "70353fe142d7d59a4a44e358db677766ba3b7eec3f67712a8f52f90feae62709",
-  "exeSizeBytes": 61929828,
+  "exeSha256": "4a05576200c6d175b611c0c245b5b908cd0f6fd53df673ccfaa7a627be26f524",
+  "exeSizeBytes": 61929928,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Fixed new EthernetKRL connections sometimes being reported as lost when reopened right after closing.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- EthernetKRL 접속을 끊고 바로 다시 접속하면 새 접속이 끊긴 것으로 표시될 수 있던 문제를 고쳤습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Points inside other folds can now be touched up and their forms changed. New lines go right below the selected line.\n- Fixed points being skipped when a stopped program was edited and resumed. It now restarts from the interrupted motion.\n- Fixed the tool and base of earlier lines changing when an existing point name was reused.\n- Selecting another program, resetting and deselecting are refused while the program runs or the robot is stopping.\n- Fixed the source not changing when another program was picked with a form open.\n- The reason a program cannot start is also shown in the status bar.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- 다른 FOLD 안에 있는 점도 Touch Up과 폼 바꾸기를 할 수 있습니다. 새 줄도 고른 줄 바로 아래에 들어갑니다.\n- 멈춘 프로그램을 고치고 이어 가면 점을 건너뛰던 문제를 고쳤습니다. 이제 멈췄던 움직임부터 다시 합니다.\n- 이미 있는 점 이름을 다시 쓸 때 앞줄의 공구와 베이스까지 바뀌던 문제를 고쳤습니다.\n- 실행 중이거나 멈추는 중에는 다른 프로그램 선택, 처음으로, 선택 해제를 하지 않습니다.\n- 폼을 연 채 다른 프로그램을 고르면 소스가 바뀌지 않던 문제를 고쳤습니다.\n- 시작할 수 없는 이유를 아래 상태줄에도 보여 줍니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.3",
+  "releaseTag": "v0.8.4",
   "schemaVersion": 1,
-  "sha256": "53ae063b2e7c4bcae9af2c3fb3d2ac3268b044a7f1f48611b1ebe062a869c7bc",
+  "sha256": "873d66ab97b954e8207afdbadf7ccb92759d73f3ec2d37f0ebf578486e671e5d",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56447473,
-  "version": "0.8.3",
-  "signature": "99227cde777709cfd248a8a78ba0c4180bffc0d79ddf28b96cea0631f846b01eb7714c8df560668eac6b1f0f8e68e88480bb2a6a6a9eed958f40fdf1084efa2c"
+  "sizeBytes": 56447539,
+  "version": "0.8.4",
+  "signature": "7bc6abf37c5dd1332e248a8087263434386c9905d40025539b4b0d6ed6cddab12d7014523f1ffc8d421d00e84506f33772afe640c6b3bbadafad151de4835c06"
 }
