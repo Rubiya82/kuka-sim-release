@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.2-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.2/Y200Client-0.8.2-win-x64.zip",
+  "assetName": "Y200Client-0.8.3-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.3/Y200Client-0.8.3-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "cc9ff4e9d95369c90cc727aef8fea8dd1f947f8972e92577cc8bf09f8a810153",
-  "exeSizeBytes": 61929829,
+  "exeSha256": "70353fe142d7d59a4a44e358db677766ba3b7eec3f67712a8f52f90feae62709",
+  "exeSizeBytes": 61929828,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Fixed TRIGGER outputs being overwritten by the next value before a PLC could see them.\n- Fixed TRIGGERs that fire together running in reverse order.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- TRIGGER가 켠 출력이 바로 다음 값에 덮여 PLC에 보이지 않던 문제를 고쳤습니다.\n- 함께 걸린 TRIGGER가 거꾸로 실행되던 문제를 고쳤습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Fixed new EthernetKRL connections sometimes being reported as lost when reopened right after closing.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- EthernetKRL 접속을 끊고 바로 다시 접속하면 새 접속이 끊긴 것으로 표시될 수 있던 문제를 고쳤습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.2",
+  "releaseTag": "v0.8.3",
   "schemaVersion": 1,
-  "sha256": "983e4c692b749ecd5cd19356c21e1416217befb5ada8c7c0aeffd0f8e9aaa960",
+  "sha256": "53ae063b2e7c4bcae9af2c3fb3d2ac3268b044a7f1f48611b1ebe062a869c7bc",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56447485,
-  "version": "0.8.2",
-  "signature": "c8e91f55791fe5aa8123bbcd97f37d7226e74d18dd35f724b7bcc6665425a31042eca7a99db5a493cd6245603107ba266831da33594af2b93762a829bdb44d1d"
+  "sizeBytes": 56447473,
+  "version": "0.8.3",
+  "signature": "99227cde777709cfd248a8a78ba0c4180bffc0d79ddf28b96cea0631f846b01eb7714c8df560668eac6b1f0f8e68e88480bb2a6a6a9eed958f40fdf1084efa2c"
 }
