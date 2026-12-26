@@ -15,7 +15,7 @@ KR C4 로봇 프로그램을 실제 로봇 없이 시험하는 Windows 프로그
 Authenticode 서명이 없어 처음 실행할 때 Windows가 경고할 수 있습니다. 릴리스에 적힌 SHA-256과 받은 파일이 같은지 확인할 수 있습니다.
 
 ```powershell
-Get-FileHash .\KukaSim-0.8.7-win-x64.zip
+Get-FileHash .\KukaSim-0.8.8-win-x64.zip
 ```
 
 ## 업데이트
