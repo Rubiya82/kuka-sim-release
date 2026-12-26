@@ -1,21 +1,21 @@
 {
-  "assetName": "PlcEmulator-0.8.2-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.2/PlcEmulator-0.8.2-win-x64.zip",
+  "assetName": "PlcEmulator-0.8.3-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.3/PlcEmulator-0.8.3-win-x64.zip",
   "exePath": "PlcEmulator.exe",
-  "exeSha256": "45a9fc3d1dff410c47a95e27e521f68be1403ebe55259d2c999e2db256e51493",
-  "exeSizeBytes": 61785089,
+  "exeSha256": "3373f478506e3c8863f80a03588a48c68588b7af74f8f56485198d113ec0e5cb",
+  "exeSizeBytes": 61785097,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Fixed TRIGGER outputs being overwritten by the next value before a PLC could see them.\n- Fixed TRIGGERs that fire together running in reverse order.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- TRIGGER가 켠 출력이 바로 다음 값에 덮여 PLC에 보이지 않던 문제를 고쳤습니다.\n- 함께 걸린 TRIGGER가 거꾸로 실행되던 문제를 고쳤습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Fixed new EthernetKRL connections sometimes being reported as lost when reopened right after closing.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- EthernetKRL 접속을 끊고 바로 다시 접속하면 새 접속이 끊긴 것으로 표시될 수 있던 문제를 고쳤습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.2",
+  "releaseTag": "v0.8.3",
   "schemaVersion": 1,
-  "sha256": "08688c8c3573132ed611bccb5aad5a4464017fcb57cf05361a1aad73ee82e406",
+  "sha256": "8141e42cedc760d104fe41670481eafe703b8283f1c2b57340c5d8848bd4b4b6",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56303104,
-  "version": "0.8.2",
-  "signature": "28d43c8e160b3e5d3a562a96faf3db3988d89fd0e30bcdd766dd3451381d3725b819dc5a6df201e971bc42689a1737cfc5074af838e53223353ff3673f99b1d8"
+  "sizeBytes": 56303100,
+  "version": "0.8.3",
+  "signature": "0c58ad9e7da1f98d38a00e76902d1d7f0fac6f61a55474de36c37c83be46551aadd8edc22d911433524a38fec071fc8b155feb3393426aba57a92ffcbf5bddaf"
 }
