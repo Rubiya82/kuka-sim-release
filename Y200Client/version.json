@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.4-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.4/Y200Client-0.8.4-win-x64.zip",
+  "assetName": "Y200Client-0.8.5-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.5/Y200Client-0.8.5-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "4a05576200c6d175b611c0c245b5b908cd0f6fd53df673ccfaa7a627be26f524",
-  "exeSizeBytes": 61929928,
+  "exeSha256": "bbef5f84834662bde2799d8bb9c8375cfab3d5d898c44ccf064d7b9051e9d097",
+  "exeSizeBytes": 61929956,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Points inside other folds can now be touched up and their forms changed. New lines go right below the selected line.\n- Fixed points being skipped when a stopped program was edited and resumed. It now restarts from the interrupted motion.\n- Fixed the tool and base of earlier lines changing when an existing point name was reused.\n- Selecting another program, resetting and deselecting are refused while the program runs or the robot is stopping.\n- Fixed the source not changing when another program was picked with a form open.\n- The reason a program cannot start is also shown in the status bar.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- 다른 FOLD 안에 있는 점도 Touch Up과 폼 바꾸기를 할 수 있습니다. 새 줄도 고른 줄 바로 아래에 들어갑니다.\n- 멈춘 프로그램을 고치고 이어 가면 점을 건너뛰던 문제를 고쳤습니다. 이제 멈췄던 움직임부터 다시 합니다.\n- 이미 있는 점 이름을 다시 쓸 때 앞줄의 공구와 베이스까지 바뀌던 문제를 고쳤습니다.\n- 실행 중이거나 멈추는 중에는 다른 프로그램 선택, 처음으로, 선택 해제를 하지 않습니다.\n- 폼을 연 채 다른 프로그램을 고르면 소스가 바뀌지 않던 문제를 고쳤습니다.\n- 시작할 수 없는 이유를 아래 상태줄에도 보여 줍니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Slow approach to the first point (BCO): after selecting a program or line, start moves slowly to the first point and stops. In T1, T2 and AUT, press start once more to continue. External automatic (EX) is unchanged.\n- Acceleration and approximation distance can be edited in inline forms.\n- Touch Up now shows how far the point moves and which other lines use it, and asks first.\n- Edits can be undone (Ctrl+Z) and redone (Ctrl+Y).\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- 첫 점까지 저속 이동(BCO): 프로그램이나 줄을 선택하고 시작하면 첫 점까지 천천히 가서 멈춥니다. T1, T2, AUT에서는 시작을 한 번 더 눌러야 이어서 실행합니다. 외부 자동(EX)은 전과 같습니다.\n- 인라인 폼에서 가속도와 근사 거리를 바꿀 수 있습니다.\n- Touch Up 하기 전에 옮겨지는 거리와 같은 점을 쓰는 다른 줄을 보여 주고 묻습니다.\n- 편집을 되돌리고(Ctrl+Z) 다시 할(Ctrl+Y) 수 있습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.4",
+  "releaseTag": "v0.8.5",
   "schemaVersion": 1,
-  "sha256": "873d66ab97b954e8207afdbadf7ccb92759d73f3ec2d37f0ebf578486e671e5d",
+  "sha256": "d7137fcfe119886abda3d700e7a0ebee8dab17800fb26efa5c68c8162885cb4b",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56447539,
-  "version": "0.8.4",
-  "signature": "7bc6abf37c5dd1332e248a8087263434386c9905d40025539b4b0d6ed6cddab12d7014523f1ffc8d421d00e84506f33772afe640c6b3bbadafad151de4835c06"
+  "sizeBytes": 56447591,
+  "version": "0.8.5",
+  "signature": "2f8d46cbd64f51b7079da431c2cf76ac7fa9ddc67060e26f3cce7f470ed9dead3ccced34361abf87fa0e72ea8ac7b87aecf32a925b19b5b4938afef66b28c102"
 }
