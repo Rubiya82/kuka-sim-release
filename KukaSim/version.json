@@ -1,21 +1,21 @@
 {
-  "assetName": "KukaSim-0.8.6-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.6/KukaSim-0.8.6-win-x64.zip",
+  "assetName": "KukaSim-0.8.7-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.7/KukaSim-0.8.7-win-x64.zip",
   "exePath": "KukaSim.exe",
-  "exeSha256": "dc0ffe1db101283d9b2f6154ec73ce4849fd899837faa8cb057dbe993d61bd67",
-  "exeSizeBytes": 65398055,
+  "exeSha256": "d585fdb45899462c1c48792c1e832d3b1616f83b61c33f1700d55a5505a02565",
+  "exeSizeBytes": 65442643,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- The SmartPAD is now a floating window above the main window. Move it to another monitor or resize it; its position and size are remembered. It can also be docked in the main window or hidden.\n- The controls are laid out like a smartPAD: operating mode and emergency stop at the top, start, stop and backward on the left, jog and speed keys on the right, and the status bar, messages and program in the middle.\n- The reason for a stop is shown in the main window while the pendant is floating or hidden.\n- EthernetKRL and Y200 address and port settings open with the '접속 설정' (connection settings) button in each tab.\n- The 3D robot is no longer cut off at the top and bottom in wide windows.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- SmartPAD가 메인 창 위에 떠 있는 창이 되었습니다. 다른 모니터로 옮기거나 크기를 바꿀 수 있고, 위치와 크기를 기억합니다. 메인 창에 고정하거나 숨길 수도 있습니다.\n- 화면을 smartPAD와 비슷한 배치로 바꿨습니다. 위에 운전 모드와 비상정지, 왼쪽에 시작·정지·역방향, 오른쪽에 조그와 속도 키, 가운데에 상태 표시줄, 메시지, 프로그램이 있습니다.\n- 펜던트를 숨기거나 띄워 두어도 로봇이 멈춘 이유가 메인 창에 나옵니다.\n- EthernetKRL과 Y200의 주소, 포트 설정은 각 탭의 '접속 설정' 단추를 누르면 나옵니다.\n- 넓은 창에서 3D 로봇의 위아래가 잘리지 않습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- The SmartPAD now resembles the KR C4 smartPAD: a one-line status bar, a navigator with folders, message counts by type and white jog keys. Axis names turn green when jogging is possible.\n- Spline blocks can be created with an inline form, and SPL, SLIN and SCIRC points taught inside them.\n- Added inline forms for PULSE, SYN OUT, SYN PULSE and WAIT FOR with several conditions.\n- Lines can be copied and pasted. Pasting into another program brings the points along.\n- The jog increment is at the right end of the status bar, and the jog coordinate system is above the jog keys.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- SmartPAD 화면을 KR C4 smartPAD와 비슷한 모양으로 바꿨습니다. 한 줄 상태 표시줄, 폴더가 있는 내비게이터, 종류별 메시지 수, 흰색 조그 키가 있고, 조그할 수 있으면 축 이름이 초록색이 됩니다.\n- 스플라인 블록을 인라인 폼으로 만들고 그 안에 SPL, SLIN, SCIRC 점을 티칭할 수 있습니다.\n- PULSE, SYN OUT, SYN PULSE와 조건이 여럿인 WAIT FOR 폼을 추가했습니다.\n- 줄을 복사해 붙여 넣을 수 있습니다. 다른 프로그램에 넣으면 점도 함께 옮깁니다.\n- 조그 거리는 상태 표시줄 오른쪽 끝에서, 조그 좌표계는 조그 키 위쪽에서 고릅니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.6",
+  "releaseTag": "v0.8.7",
   "schemaVersion": 1,
-  "sha256": "b5951277748b3a21791067c4c1f121406c9193f957b1f562bc4db84a65db3d78",
+  "sha256": "c12baa8f37df69f69ea262a6bc3f06d3bd4bc3249f7d055db5ea6bf2fbb72879",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 59801056,
-  "version": "0.8.6",
-  "signature": "298909390362eafef762ef0c477cd8cacdfa96a70eea4f786d6b1b173b5fd5f6b92726a4b4bb0dcaf1286056b482539628ac48a92d17da43116770d94ca66a8f"
+  "sizeBytes": 59827482,
+  "version": "0.8.7",
+  "signature": "7d57acf18c7819d9974529f74633600270a10deb1c0ee75893836e0daf9554a73b514c1dc74938695c10e2a11854380d4b3f6bdf6ebf1447a089a14e1fa97b8c"
 }
