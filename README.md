@@ -2,6 +2,8 @@
 
 KR C4 로봇 프로그램을 실제 로봇 없이 시험하는 Windows 프로그램 세 개입니다. 설치하지 않고 exe 하나로 실행합니다.
 
+**[제품 소개와 다운로드](https://rubiya82.github.io/kuka-sim-release/)**
+
 | 프로그램 | 하는 일 |
 |---|---|
 | **KukaSim** | WorkVisual 프로젝트(`.wvs`)나 제어기 아카이브를 열어 KRL을 실행합니다. 조그와 티칭, 3D와 충돌 확인, EthernetKRL, Y200 I/O를 지원합니다 |
