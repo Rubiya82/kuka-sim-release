@@ -96,7 +96,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px}
   </div>
   <div class="detail">
    <div><h3>공구를 눌러서 붙이기</h3><p>STL이나 STEP 공구를 넣으면 볼트 구멍과 둥근 면을 찾아 줍니다. 원 중심을 눌러 플랜지에 맞추고 TCP도 정합니다.</p></div>
-   <div><h3>충돌하면 멈춤</h3><p>로봇, 공구, 주변 설비가 닿으면 빨갛게 표시하고 멈춥니다. 어느 줄에서 닿았는지도 알립니다.</p></div>
+   <div><h3>충돌하면 멈춤</h3><p>로봇, 공구, 주변 설비가 닿으면 빨갛게 표시하고 멈춥니다. 정한 거리보다 가까워지면 닿기 전에 알리고, 어느 줄이었는지 남깁니다.</p></div>
    <div><h3>부품 집기와 놓기</h3><p>그리퍼 출력에 따라 부품이 붙고 놓입니다. 집음 확인 입력도 저절로 켜져 프로그램이 이어집니다.</p></div>
   </div>
  </div>
@@ -166,7 +166,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px}
 <footer class="note">
  <div class="wrap">
   <p>KUKA와 미쯔비시전기가 만들거나 보증한 제품이 아닙니다. KUKA, KR C, smartPAD, WorkVisual, EthernetKRL, OfficeLite는 KUKA의, MELSEC은 미쯔비시전기의 상표입니다.</p>
-  <p>3D 로봇 모델은 <a href="https://github.com/kroshu/kuka_robot_descriptions">kuka_robot_descriptions</a>(Apache-2.0)를 줄이고 바꾼 것이고, STEP은 <a href="https://github.com/Open-Cascade-SAS/OCCT">Open CASCADE Technology</a>(LGPL-2.1, 예외 1.0)와 <a href="https://www.nuget.org/packages/NetOcc">NetOcc</a>(MIT)로 읽습니다. <a href="https://github.com/Rubiya82/kuka-sim-release/tree/main/licenses">구성 요소 고지</a></p>
+  <p>3D 로봇 모델은 <a href="https://github.com/kroshu/kuka_robot_descriptions">kuka_robot_descriptions</a>(Apache-2.0)의 색과 좌표를 바꾼 것이고, STEP은 <a href="https://github.com/Open-Cascade-SAS/OCCT">Open CASCADE Technology</a>(LGPL-2.1, 예외 1.0)와 <a href="https://www.nuget.org/packages/NetOcc">NetOcc</a>(MIT)로 읽습니다. <a href="https://github.com/Rubiya82/kuka-sim-release/tree/main/licenses">구성 요소 고지</a></p>
  </div>
 </footer>
 <script>
