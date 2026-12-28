@@ -1,21 +1,21 @@
 {
-  "assetName": "KukaSim-0.8.11-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.11/KukaSim-0.8.11-win-x64.zip",
+  "assetName": "KukaSim-0.8.12-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.12/KukaSim-0.8.12-win-x64.zip",
   "exePath": "KukaSim.exe",
-  "exeSha256": "699a749d05950de905b9d1d1ff1276dd71b5663dd2160997f669158c705e43ab",
-  "exeSizeBytes": 110193314,
+  "exeSha256": "a7cede71b676db8adae42f52dfe0c8fee99f3257031b6887215a59d83c037859",
+  "exeSizeBytes": 117570513,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Fixed the robot 3D models that looked broken. Lettering, bolt holes and cables now show correctly on all 10 robots.\n- Added a clearance warning: you are told before contact when objects come closer than a set distance (20 mm by default), and the closest points and program lines are recorded.\n- OUT, PULSE, SYN OUT, SYN PULSE and multi-condition WAIT FOR inline forms now match the OrangeEdit format, so newly inserted forms also open there (the PATH value of SYN forms appears empty in OrangeEdit).\n- The exe grew from 93 MB to 105 MB because of the more detailed 3D models.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- 깨져 보이던 로봇 3D 모델을 고쳤습니다. 10개 기종 모두 KUKA 글자, 볼트 구멍, 케이블이 제대로 보입니다.\n- 충돌 여유 거리 알림이 생겼습니다. 물체가 정한 거리(기본 20 mm)보다 가까워지면 닿기 전에 알리고, 가장 가까웠던 곳과 프로그램 줄을 기록합니다.\n- OUT, PULSE, SYN OUT, SYN PULSE와 조건이 여럿인 WAIT FOR 인라인 폼의 형식을 OrangeEdit과 맞췄습니다. 새로 넣은 폼은 OrangeEdit에서도 폼으로 열립니다(SYN 폼의 PATH 값은 거기서 비어 보입니다).\n- 3D 모델이 자세해져 exe가 93 MB에서 105 MB로 커졌습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Added 13 robots, for a total of 23.\n  - AGILUS: KR 4 R600, KR 6 R700-2 / R900-2 / R700 sixx / R900 sixx, KR 7 R900-3, KR 10 R1100-2 / R1100-3, KR 13 R900-3, KR 16 R1100-3\n  - CYBERTECH nano: KR 10 R1420, KR 10 R1440-2\n  - SR 10 R1420: no public data was found, so it uses the dimensions and 3D model of the KR 10 R1420 and may differ from the real robot.\n- KR 6 R900-2 and KR 10 R900-2, which have the same arm lengths, are told apart by the robot name in the project.\n- Fixed the top of small robots being cut off in the initial 3D view.\n- The acceleration of the KR 10 R1420 is approximate because no public data was found, so motion times may differ from the real robot.\n\nPlcEmulator, Y200Client\n- No functional changes.",
+    "ko": "KukaSim\n- 로봇 기종 13개를 추가해 모두 23종이 되었습니다.\n  - AGILUS: KR 4 R600, KR 6 R700-2 / R900-2 / R700 sixx / R900 sixx, KR 7 R900-3, KR 10 R1100-2 / R1100-3, KR 13 R900-3, KR 16 R1100-3\n  - CYBERTECH nano: KR 10 R1420, KR 10 R1440-2\n  - SR 10 R1420: 공개 자료를 찾지 못해 KR 10 R1420의 수치와 3D 모델을 그대로 씁니다. 실제와 다를 수 있습니다.\n- 팔 길이가 같은 KR 6 R900-2와 KR 10 R900-2는 프로젝트에 적힌 로봇 이름으로 구분합니다.\n- 작은 기종의 윗부분이 처음 화면에서 잘리던 문제를 고쳤습니다.\n- KR 10 R1420의 가속도는 공개 자료가 없어 근사값입니다. 이동 시간이 실제와 다를 수 있습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.11",
+  "releaseTag": "v0.8.12",
   "schemaVersion": 1,
-  "sha256": "6deda49270f6e64b43682c61c7d939aa588210af594f6caa8170cd780947daf3",
+  "sha256": "d452a0bc2fdac94da57f2664190f021c05e93d9179b1e77bec8e770b929683d4",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 104208268,
-  "version": "0.8.11",
-  "signature": "9c8b4df56090a892e7d46194a09800241696a5f67823b92d92d2c4ea6e794349242d1cb4265a8defdb8381cf3dfb788981eb1b82a86660064d36f996fb968ea5"
+  "sizeBytes": 111582228,
+  "version": "0.8.12",
+  "signature": "58db9b3a45251f2a3a601fe8867f81c61c69797ad9ff94968b858402c520e54bfd80e8760dc6140546294154bede2fc323a01b215593392e24cf3a348f704471"
 }
