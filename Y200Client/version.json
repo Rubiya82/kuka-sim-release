@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.12-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.12/Y200Client-0.8.12-win-x64.zip",
+  "assetName": "Y200Client-0.8.13-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.13/Y200Client-0.8.13-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "a1e309b2070602e41679bd49988a61478e37c8caae46baace6b6969fa83b3309",
-  "exeSizeBytes": 61931401,
+  "exeSha256": "a66a5dab95df31c39abb78cd6e22e7607f54097304d183ed579ad67b65fd540a",
+  "exeSizeBytes": 61993796,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Added 13 robots, for a total of 23.\n  - AGILUS: KR 4 R600, KR 6 R700-2 / R900-2 / R700 sixx / R900 sixx, KR 7 R900-3, KR 10 R1100-2 / R1100-3, KR 13 R900-3, KR 16 R1100-3\n  - CYBERTECH nano: KR 10 R1420, KR 10 R1440-2\n  - SR 10 R1420: no public data was found, so it uses the dimensions and 3D model of the KR 10 R1420 and may differ from the real robot.\n- KR 6 R900-2 and KR 10 R900-2, which have the same arm lengths, are told apart by the robot name in the project.\n- Fixed the top of small robots being cut off in the initial 3D view.\n- The acceleration of the KR 10 R1420 is approximate because no public data was found, so motion times may differ from the real robot.\n\nPlcEmulator, Y200Client\n- No functional changes.",
-    "ko": "KukaSim\n- 로봇 기종 13개를 추가해 모두 23종이 되었습니다.\n  - AGILUS: KR 4 R600, KR 6 R700-2 / R900-2 / R700 sixx / R900 sixx, KR 7 R900-3, KR 10 R1100-2 / R1100-3, KR 13 R900-3, KR 16 R1100-3\n  - CYBERTECH nano: KR 10 R1420, KR 10 R1440-2\n  - SR 10 R1420: 공개 자료를 찾지 못해 KR 10 R1420의 수치와 3D 모델을 그대로 씁니다. 실제와 다를 수 있습니다.\n- 팔 길이가 같은 KR 6 R900-2와 KR 10 R900-2는 프로젝트에 적힌 로봇 이름으로 구분합니다.\n- 작은 기종의 윗부분이 처음 화면에서 잘리던 문제를 고쳤습니다.\n- KR 10 R1420의 가속도는 공개 자료가 없어 근사값입니다. 이동 시간이 실제와 다를 수 있습니다.\n\nPlcEmulator, Y200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Select and Open now behave differently on the SmartPAD. A selected program runs and can be edited in T1 and T2; an opened program can only be edited, not run.\n- Source lines can be typed into directly, without switching to text mode. Changes to a selected program apply when you move to another line; an opened program asks whether to save when it is closed.\n- Added user groups to the main menu (☰). No password is needed and the initial group is Expert. Typing into source lines requires Expert or Administrator; inline forms and Touch Up require User or higher.\n- In AUT and EX, programs are view-only for every group.\n\nKukaSim, PlcEmulator, Y200Client\n- Added program icons.",
+    "ko": "KukaSim\n- SmartPAD의 선택과 열기를 나눴습니다. 선택한 프로그램은 실행하고 T1·T2에서 고칠 수 있으며, 열기로 연 프로그램은 편집만 되고 실행되지 않습니다.\n- 텍스트 모드로 바꾸지 않아도 소스 줄을 누르고 바로 입력해 고칠 수 있습니다. 선택한 프로그램은 다른 줄로 옮기면 바로 반영되고, 열기로 연 프로그램은 닫을 때 저장할지 묻습니다.\n- 주 메뉴(☰)에 사용자 그룹을 추가했습니다. 비밀번호 없이 고르며 처음에는 전문가입니다. 소스 줄 입력은 전문가와 관리자, 인라인 폼과 Touch Up은 사용자 이상이 할 수 있습니다.\n- AUT와 EX에서는 그룹과 관계없이 프로그램을 보기만 할 수 있습니다.\n\nKukaSim, PlcEmulator, Y200Client\n- 프로그램 아이콘을 추가했습니다."
   },
-  "releaseTag": "v0.8.12",
+  "releaseTag": "v0.8.13",
   "schemaVersion": 1,
-  "sha256": "4a3e8c9aa956c3d7c438802472dbe5e85cece0546c7a8af708949875e12d9a8e",
+  "sha256": "18d8800129ee07131a411c1caaa05d7786ec7a0f4f7af0a09cb1ebb086414f8d",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56448940,
-  "version": "0.8.12",
-  "signature": "c266be1e07a25222edd9ff29a0ecb6a172ec4c489f32b827f78866a19cacdb7cfb1d2d63544b8fb6ba29e740f67a9671806afc3dd373739ee8e3810e5422da03"
+  "sizeBytes": 56509987,
+  "version": "0.8.13",
+  "signature": "22f091b340f150e6177c6cef404d3e61bf11aa62cc106137951c7d649fc79cc642e5456a500c4b75134887c256472d2ff1111f5b871e4c827655d045d8b7cd84"
 }
