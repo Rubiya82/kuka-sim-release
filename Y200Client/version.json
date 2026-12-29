@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.13-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.13/Y200Client-0.8.13-win-x64.zip",
+  "assetName": "Y200Client-0.8.14-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.14/Y200Client-0.8.14-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "a66a5dab95df31c39abb78cd6e22e7607f54097304d183ed579ad67b65fd540a",
-  "exeSizeBytes": 61993796,
+  "exeSha256": "79186fbf30440336d8947f3e7533032174a1bf1c905855298cf4557a85622d01",
+  "exeSizeBytes": 62001146,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Select and Open now behave differently on the SmartPAD. A selected program runs and can be edited in T1 and T2; an opened program can only be edited, not run.\n- Source lines can be typed into directly, without switching to text mode. Changes to a selected program apply when you move to another line; an opened program asks whether to save when it is closed.\n- Added user groups to the main menu (☰). No password is needed and the initial group is Expert. Typing into source lines requires Expert or Administrator; inline forms and Touch Up require User or higher.\n- In AUT and EX, programs are view-only for every group.\n\nKukaSim, PlcEmulator, Y200Client\n- Added program icons.",
-    "ko": "KukaSim\n- SmartPAD의 선택과 열기를 나눴습니다. 선택한 프로그램은 실행하고 T1·T2에서 고칠 수 있으며, 열기로 연 프로그램은 편집만 되고 실행되지 않습니다.\n- 텍스트 모드로 바꾸지 않아도 소스 줄을 누르고 바로 입력해 고칠 수 있습니다. 선택한 프로그램은 다른 줄로 옮기면 바로 반영되고, 열기로 연 프로그램은 닫을 때 저장할지 묻습니다.\n- 주 메뉴(☰)에 사용자 그룹을 추가했습니다. 비밀번호 없이 고르며 처음에는 전문가입니다. 소스 줄 입력은 전문가와 관리자, 인라인 폼과 Touch Up은 사용자 이상이 할 수 있습니다.\n- AUT와 EX에서는 그룹과 관계없이 프로그램을 보기만 할 수 있습니다.\n\nKukaSim, PlcEmulator, Y200Client\n- 프로그램 아이콘을 추가했습니다."
+    "en": "KukaSim\n- Up to 8 robots can be placed in one cell and run at the same time. Each robot has its own controller, and the pendant shows the robot you select. Start with \"로봇 추가\" (Add robot).\n- $OUT signals of one robot can be linked to $IN signals of another. EthernetKRL addresses and Y200 are set per robot.\n- Collisions between robots, and with the equipment of other robots, are detected.\n- A robot can pick up a part that another robot has placed, or take it directly from the other robot's gripper.\n- Saving the cell stores every robot's programs, position, tools, equipment and links in a single .kukacell file.\n- Opening a controller backup ZIP now shows the signals and buses of the I/O connections. Device and channel names are shown too if the backup contains a matching .wvs.\n- If a ZIP contains several robots or .wvs files, you can choose which one to open. A ZIP inside a ZIP is opened too, one level deep.\n- Files and folders can be opened by dropping them on the window.\n- For archives that cannot be opened (password-protected, 7z, RAR), the reason and a way around it are shown.",
+    "ko": "KukaSim\n- 로봇을 8대까지 한 셀에 놓고 동시에 실행합니다. 로봇마다 제어기가 따로 있고, 펜던트는 고른 로봇 하나를 보여 줍니다. '로봇 추가'로 시작합니다.\n- 한 로봇의 $OUT을 다른 로봇의 $IN에 이을 수 있습니다. EthernetKRL 접속 주소와 Y200도 로봇마다 따로 정합니다.\n- 로봇끼리, 또 다른 로봇의 설비에 부딪히는지 확인합니다.\n- 한 로봇이 놓은 부품을 다른 로봇이 집고, 손에서 손으로 넘길 수도 있습니다.\n- 셀 저장으로 로봇마다의 프로그램, 자리, 공구·설비, 연결을 파일 하나(.kukacell)에 담습니다.\n- 제어기 백업 ZIP을 열면 I/O 연결의 신호와 버스가 나옵니다. 백업에 맞는 .wvs가 들어 있으면 장치와 채널 이름도 나옵니다.\n- ZIP에 로봇이나 .wvs가 여러 개 들어 있으면 골라서 열 수 있고, ZIP 안의 ZIP도 한 단계까지 엽니다.\n- 파일이나 폴더를 창에 끌어다 놓아 열 수 있습니다.\n- 열지 못하는 압축 파일(암호, 7z, RAR)은 이유와 해결 방법을 알려 줍니다."
   },
-  "releaseTag": "v0.8.13",
+  "releaseTag": "v0.8.14",
   "schemaVersion": 1,
-  "sha256": "18d8800129ee07131a411c1caaa05d7786ec7a0f4f7af0a09cb1ebb086414f8d",
+  "sha256": "b32a9a5bf6c0239f7a45fa8a14db78dd87194d84b0383717d8184a3a443849bf",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56509987,
-  "version": "0.8.13",
-  "signature": "22f091b340f150e6177c6cef404d3e61bf11aa62cc106137951c7d649fc79cc642e5456a500c4b75134887c256472d2ff1111f5b871e4c827655d045d8b7cd84"
+  "sizeBytes": 56517125,
+  "version": "0.8.14",
+  "signature": "449e88ef77848725cf2a57e72130dcec4aee3df6c82ea0b5511bfa21a19e91b7b8b527413dab61553ad1e8c66e4719061097eb255b49494a06310fdbcfb518c5"
 }
