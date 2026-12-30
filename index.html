@@ -63,7 +63,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px}
  <div class="wrap">
   <nav aria-label="페이지 안">
    <b>KukaSim</b>
-   <a href="#kukasim">시뮬레이터</a><a href="#plc">PLC 에뮬레이터</a><a href="#y200">Y200 클라이언트</a><a href="#start">시작하기</a><a href="https://github.com/Rubiya82/kuka-sim-release/releases">변경 내역</a>
+   <a href="#kukasim">시뮬레이터</a><a href="#plc">PLC 에뮬레이터</a><a href="#y200">Y200 클라이언트</a><a href="#eip">IO 모듈</a><a href="#start">시작하기</a><a href="https://github.com/Rubiya82/kuka-sim-release/releases">변경 내역</a>
   </nav>
   <h1>로봇 없이 KRL을 끝까지 돌려 봅니다</h1>
   <p class="lead">WorkVisual 프로젝트를 그대로 열어 KR C4 로봇 프로그램을 실행하고, PLC 통신과 I/O까지 PC에서 시험합니다.</p>
@@ -138,6 +138,23 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px}
  </div>
 </section>
 
+<section class="app" id="eip">
+ <div class="wrap row">
+  <div>
+   <h2>EipEmulator: EtherNet/IP IO 모듈</h2>
+   <p>IO 모듈 없이 EtherNet/IP 신호를 시험합니다. KukaSim이 이 모듈에 접속해 $IN과 $OUT을 주고받습니다.</p>
+   <ul>
+    <li>입력과 출력의 크기, 어셈블리 번호를 직접 정하기</li>
+    <li>구성에 맞는 EDS 파일 만들기</li>
+    <li>접속이 거절되면 까닭을 기록에 표시</li>
+   </ul>
+   <a class="get" data-app="EipEmulator" href="https://github.com/Rubiya82/kuka-sim-release/releases/latest">EipEmulator 받기</a>
+   <p class="meta" data-meta="EipEmulator"></p>
+  </div>
+  <img class="shot" src="images/eip.webp" width="1746" height="1010" loading="lazy" alt="EipEmulator 화면. 모듈 구성과 입력, 출력 목록, 접속한 로봇이 보인다">
+ </div>
+</section>
+
 <section class="band" id="start">
  <div class="wrap row">
   <div>
@@ -172,7 +189,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px}
 </footer>
 <script>
 // 자동 업데이트가 쓰는 version.json에서 최신 버전을 읽는다. 읽지 못하면 최신 릴리스 페이지로 가는 링크가 그대로 남는다
-for (const app of ['KukaSim', 'PlcEmulator', 'Y200Client'])
+for (const app of ['KukaSim', 'PlcEmulator', 'Y200Client', 'EipEmulator'])
   fetch(app + '/version.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(v => {
     if (!v.downloadUrl.startsWith('https://github.com/Rubiya82/kuka-sim-release/releases/download/')) return;
     for (const a of document.querySelectorAll(`[data-app="${app}"]`)) a.href = v.downloadUrl;
