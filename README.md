@@ -1,6 +1,6 @@
 # KUKA 시뮬레이터와 통신 시험 도구
 
-KR C4 로봇 프로그램을 실제 로봇 없이 시험하는 Windows 프로그램 세 개입니다. 설치하지 않고 exe 하나로 실행합니다.
+KR C4 로봇 프로그램을 실제 로봇 없이 시험하는 Windows 프로그램 네 개입니다. 설치하지 않고 exe 하나로 실행합니다.
 
 **[제품 소개와 다운로드](https://rubiya82.github.io/kuka-sim-release/)**
 
@@ -9,6 +9,7 @@ KR C4 로봇 프로그램을 실제 로봇 없이 시험하는 Windows 프로그
 | **KukaSim** | WorkVisual 프로젝트(`.wvs`)나 제어기 아카이브를 열어 KRL을 실행합니다. 조그와 티칭, 3D와 충돌 확인, EthernetKRL, Y200 I/O를 지원합니다 |
 | **PlcEmulator** | 미쯔비시 Q 시리즈의 3E 프로토콜(ASCII, 바이너리)로 답하는 PLC를 흉내 냅니다 |
 | **Y200Client** | Y200으로 접속해 I/O를 조작하고 로봇의 현재 위치를 봅니다 |
+| **EipEmulator** | EtherNet/IP IO 모듈을 흉내 내고, 설정 프로그램에 넣을 EDS 파일을 만듭니다 |
 
 ## 받기
 
@@ -17,7 +18,7 @@ KR C4 로봇 프로그램을 실제 로봇 없이 시험하는 Windows 프로그
 Authenticode 서명이 없어 처음 실행할 때 Windows가 경고할 수 있습니다. 릴리스에 적힌 SHA-256과 받은 파일이 같은지 확인할 수 있습니다.
 
 ```powershell
-Get-FileHash .\KukaSim-0.8.14-win-x64.zip
+Get-FileHash .\KukaSim-0.8.15-win-x64.zip
 ```
 
 ## 업데이트
