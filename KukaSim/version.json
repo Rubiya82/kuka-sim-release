@@ -1,21 +1,21 @@
 {
-  "assetName": "KukaSim-0.8.14-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.14/KukaSim-0.8.14-win-x64.zip",
+  "assetName": "KukaSim-0.8.15-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.15/KukaSim-0.8.15-win-x64.zip",
   "exePath": "KukaSim.exe",
-  "exeSha256": "a08e84f1978ddb55702447dab6cfb97518fe0b27d4c0e8328a6ba67b2f8825d5",
-  "exeSizeBytes": 117733448,
+  "exeSha256": "55dc110baf624e36d96598a22f50ba58d1e20ef8bbaa6b531a6385e60f1c031c",
+  "exeSizeBytes": 117788837,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Up to 8 robots can be placed in one cell and run at the same time. Each robot has its own controller, and the pendant shows the robot you select. Start with \"로봇 추가\" (Add robot).\n- $OUT signals of one robot can be linked to $IN signals of another. EthernetKRL addresses and Y200 are set per robot.\n- Collisions between robots, and with the equipment of other robots, are detected.\n- A robot can pick up a part that another robot has placed, or take it directly from the other robot's gripper.\n- Saving the cell stores every robot's programs, position, tools, equipment and links in a single .kukacell file.\n- Opening a controller backup ZIP now shows the signals and buses of the I/O connections. Device and channel names are shown too if the backup contains a matching .wvs.\n- If a ZIP contains several robots or .wvs files, you can choose which one to open. A ZIP inside a ZIP is opened too, one level deep.\n- Files and folders can be opened by dropping them on the window.\n- For archives that cannot be opened (password-protected, 7z, RAR), the reason and a way around it are shown.",
-    "ko": "KukaSim\n- 로봇을 8대까지 한 셀에 놓고 동시에 실행합니다. 로봇마다 제어기가 따로 있고, 펜던트는 고른 로봇 하나를 보여 줍니다. '로봇 추가'로 시작합니다.\n- 한 로봇의 $OUT을 다른 로봇의 $IN에 이을 수 있습니다. EthernetKRL 접속 주소와 Y200도 로봇마다 따로 정합니다.\n- 로봇끼리, 또 다른 로봇의 설비에 부딪히는지 확인합니다.\n- 한 로봇이 놓은 부품을 다른 로봇이 집고, 손에서 손으로 넘길 수도 있습니다.\n- 셀 저장으로 로봇마다의 프로그램, 자리, 공구·설비, 연결을 파일 하나(.kukacell)에 담습니다.\n- 제어기 백업 ZIP을 열면 I/O 연결의 신호와 버스가 나옵니다. 백업에 맞는 .wvs가 들어 있으면 장치와 채널 이름도 나옵니다.\n- ZIP에 로봇이나 .wvs가 여러 개 들어 있으면 골라서 열 수 있고, ZIP 안의 ZIP도 한 단계까지 엽니다.\n- 파일이나 폴더를 창에 끌어다 놓아 열 수 있습니다.\n- 열지 못하는 압축 파일(암호, 7z, RAR)은 이유와 해결 방법을 알려 줍니다."
+    "en": "EipEmulator (new program)\n- Emulates an EtherNet/IP I/O module. When KukaSim or another scanner connects, it sends inputs and receives outputs.\n- Set the input and output sizes and assembly numbers, and create an EDS file for that configuration.\n- Not yet checked with WorkVisual or a real KUKA controller.\n\nKukaSim\n- Added an EtherNet/IP tab: map up to 16 I/O modules per robot to $IN and $OUT. Modules can also be added from their EDS files.\n\nPlcEmulator\n- Device sizes now match the Q06UDV CPU defaults. D went from 65536 to 22528 points, and file registers (R, ZR) and retentive timers must be assigned before use.\n- If you use D22528 or above, or R, increase the size under \"장치 점수\" (Device points) on the left.\n- SM and SD values written by the CPU itself are now provided: always ON (SM400), clocks, operating status, device sizes, scan time and more.\n\nY200Client\n- No functional changes.",
+    "ko": "EipEmulator (새 프로그램)\n- EtherNet/IP IO 모듈을 흉내 냅니다. KukaSim이나 다른 스캐너가 접속하면 입력을 보내고 출력을 받습니다.\n- 입력과 출력의 바이트 수, 어셈블리 번호를 정하고 그 구성의 EDS 파일을 만듭니다.\n- WorkVisual과 실제 KUKA 제어기에서는 아직 확인하지 못했습니다.\n\nKukaSim\n- EtherNet/IP 탭이 생겼습니다. 로봇마다 IO 모듈을 16개까지 $IN, $OUT에 잇습니다. 모듈의 EDS로 추가할 수도 있습니다.\n\nPlcEmulator\n- 장치 점수를 Q06UDV CPU의 기본값에 맞췄습니다. D는 65536점에서 22528점이 되었고, 파일 레지스터(R, ZR)와 적산 타이머는 할당해야 쓸 수 있습니다.\n- D22528 이상이나 R을 쓰고 있었다면 왼쪽의 '장치 점수'에서 늘리세요.\n- 항상 ON(SM400), 클록, 운전 상태, 장치 점수, 스캔 타임 등 CPU가 스스로 쓰는 SM과 SD에 값이 들어갑니다.\n\nY200Client\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.14",
+  "releaseTag": "v0.8.15",
   "schemaVersion": 1,
-  "sha256": "1748365c700c5a712004e5f2fac4ac4cffce50dd7f4dea66ac1ba08867256431",
+  "sha256": "659bf6671ac9d17c92917f92fba8fb7fba521833b4a05372525a06b89c3685a8",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 111707593,
-  "version": "0.8.14",
-  "signature": "a4d166ca6a4b02b1a7f1bcc0bcd6e3dc6c671cf73ddc47aa48d0937d137c8fa41c6e5593bcc15a9bec8206c2ea332b78a9f7b5c6652e828e4baac413336fbc97"
+  "sizeBytes": 111756895,
+  "version": "0.8.15",
+  "signature": "2f69f7243703738e0a0ced847a5a90841ebc408accbeb855e19f4e7820037b935ab43b58978235af946327b7d8dec433ba0bc5e11feff748c7b067ee887e9cf6"
 }
