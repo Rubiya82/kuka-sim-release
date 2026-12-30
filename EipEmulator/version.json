@@ -1,0 +1,21 @@
+{
+  "assetName": "EipEmulator-0.8.15-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.15/EipEmulator-0.8.15-win-x64.zip",
+  "exePath": "EipEmulator.exe",
+  "exeSha256": "0a12e97b433c2017fc7b395628d3094e5cef5757ed2dfbc192b2f547c22cbf38",
+  "exeSizeBytes": 61848204,
+  "keyId": "kuka-sim-release-2026",
+  "platform": "windows-x64",
+  "published": true,
+  "releaseNotes": {
+    "en": "EipEmulator (new program)\n- Emulates an EtherNet/IP I/O module. When KukaSim or another scanner connects, it sends inputs and receives outputs.\n- Set the input and output sizes and assembly numbers, and create an EDS file for that configuration.\n- Not yet checked with WorkVisual or a real KUKA controller.\n\nKukaSim\n- Added an EtherNet/IP tab: map up to 16 I/O modules per robot to $IN and $OUT. Modules can also be added from their EDS files.\n\nPlcEmulator\n- Device sizes now match the Q06UDV CPU defaults. D went from 65536 to 22528 points, and file registers (R, ZR) and retentive timers must be assigned before use.\n- If you use D22528 or above, or R, increase the size under \"장치 점수\" (Device points) on the left.\n- SM and SD values written by the CPU itself are now provided: always ON (SM400), clocks, operating status, device sizes, scan time and more.\n\nY200Client\n- No functional changes.",
+    "ko": "EipEmulator (새 프로그램)\n- EtherNet/IP IO 모듈을 흉내 냅니다. KukaSim이나 다른 스캐너가 접속하면 입력을 보내고 출력을 받습니다.\n- 입력과 출력의 바이트 수, 어셈블리 번호를 정하고 그 구성의 EDS 파일을 만듭니다.\n- WorkVisual과 실제 KUKA 제어기에서는 아직 확인하지 못했습니다.\n\nKukaSim\n- EtherNet/IP 탭이 생겼습니다. 로봇마다 IO 모듈을 16개까지 $IN, $OUT에 잇습니다. 모듈의 EDS로 추가할 수도 있습니다.\n\nPlcEmulator\n- 장치 점수를 Q06UDV CPU의 기본값에 맞췄습니다. D는 65536점에서 22528점이 되었고, 파일 레지스터(R, ZR)와 적산 타이머는 할당해야 쓸 수 있습니다.\n- D22528 이상이나 R을 쓰고 있었다면 왼쪽의 '장치 점수'에서 늘리세요.\n- 항상 ON(SM400), 클록, 운전 상태, 장치 점수, 스캔 타임 등 CPU가 스스로 쓰는 SM과 SD에 값이 들어갑니다.\n\nY200Client\n- 바뀐 기능은 없습니다."
+  },
+  "releaseTag": "v0.8.15",
+  "schemaVersion": 1,
+  "sha256": "9d4656d826284605370be8fbef8602734d0f5edcec0afb3ddc2281fa70bcf24d",
+  "signatureAlgorithm": "ecdsa-p256-sha256",
+  "sizeBytes": 56365835,
+  "version": "0.8.15",
+  "signature": "915e7e79693c791d3aa71ed6f95fdfbe58b128b2b13d7a10a5d7849c304d7050fb888bfca05c3d2ab67948db8de13e02503d51ffd57c09ac80940fc7338df49a"
+}
