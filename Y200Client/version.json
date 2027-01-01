@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.15-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.15/Y200Client-0.8.15-win-x64.zip",
+  "assetName": "Y200Client-0.8.16-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.16/Y200Client-0.8.16-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "a2a286758980e6dd431dd111cc6855ffb1609cd5b8d72da969fcafe3354dffac",
-  "exeSizeBytes": 62001164,
+  "exeSha256": "bb4486d8f0751123c3b48836aa5981393422d7f22d14959da1f1177a4716835c",
+  "exeSizeBytes": 62001201,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "EipEmulator (new program)\n- Emulates an EtherNet/IP I/O module. When KukaSim or another scanner connects, it sends inputs and receives outputs.\n- Set the input and output sizes and assembly numbers, and create an EDS file for that configuration.\n- Not yet checked with WorkVisual or a real KUKA controller.\n\nKukaSim\n- Added an EtherNet/IP tab: map up to 16 I/O modules per robot to $IN and $OUT. Modules can also be added from their EDS files.\n\nPlcEmulator\n- Device sizes now match the Q06UDV CPU defaults. D went from 65536 to 22528 points, and file registers (R, ZR) and retentive timers must be assigned before use.\n- If you use D22528 or above, or R, increase the size under \"장치 점수\" (Device points) on the left.\n- SM and SD values written by the CPU itself are now provided: always ON (SM400), clocks, operating status, device sizes, scan time and more.\n\nY200Client\n- No functional changes.",
-    "ko": "EipEmulator (새 프로그램)\n- EtherNet/IP IO 모듈을 흉내 냅니다. KukaSim이나 다른 스캐너가 접속하면 입력을 보내고 출력을 받습니다.\n- 입력과 출력의 바이트 수, 어셈블리 번호를 정하고 그 구성의 EDS 파일을 만듭니다.\n- WorkVisual과 실제 KUKA 제어기에서는 아직 확인하지 못했습니다.\n\nKukaSim\n- EtherNet/IP 탭이 생겼습니다. 로봇마다 IO 모듈을 16개까지 $IN, $OUT에 잇습니다. 모듈의 EDS로 추가할 수도 있습니다.\n\nPlcEmulator\n- 장치 점수를 Q06UDV CPU의 기본값에 맞췄습니다. D는 65536점에서 22528점이 되었고, 파일 레지스터(R, ZR)와 적산 타이머는 할당해야 쓸 수 있습니다.\n- D22528 이상이나 R을 쓰고 있었다면 왼쪽의 '장치 점수'에서 늘리세요.\n- 항상 ON(SM400), 클록, 운전 상태, 장치 점수, 스캔 타임 등 CPU가 스스로 쓰는 SM과 SD에 값이 들어갑니다.\n\nY200Client\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Added \"다시 보기\" (Replay) below the 3D view: scrub through the recorded motion (at least the last 5 minutes) or play it at 0.05x to 2x. With several robots, all are shown at the same moment.\n- Replay shows the pose calculated in every control cycle, so intermediate motion can be checked step by step even when the screen stutters, for example over a remote connection.\n- Shows how many times per second the 3D view is redrawn, and warns when it is slow or the monitor is off.\n\nPlcEmulator, Y200Client, EipEmulator\n- No functional changes.",
+    "ko": "KukaSim\n- 3D 아래에 '다시 보기'가 생겼습니다. 지금까지의 움직임(최소 5분)을 막대로 넘기거나 0.05배~2배로 재생합니다. 로봇이 여러 대면 같은 시각의 모습을 함께 보여 줍니다.\n- 다시 보기는 제어 주기마다 계산한 자세를 보여 줍니다. 원격 접속처럼 화면이 끊기는 곳에서도 중간 움직임을 하나씩 확인할 수 있습니다.\n- 3D를 1초에 몇 번 새로 그리는지 보여 주고, 느리거나 모니터가 꺼져 있으면 알립니다.\n\nPlcEmulator, Y200Client, EipEmulator\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.15",
+  "releaseTag": "v0.8.16",
   "schemaVersion": 1,
-  "sha256": "0b5caa583ccbf735955fbcb101de3bf99c55dcc9059d86fe5711947a3b5e7b4c",
+  "sha256": "8ba52031a3e70f1a67498d9d245602a756d3dfc713f5bc5eeb123bd357114cf2",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56517164,
-  "version": "0.8.15",
-  "signature": "238df847b391ec9c614bace58a29403879149bd3522fcfdbe0fcae7563152cd790d4c3793b6e83440b55c6009fb5ad0f844ce8860bf45bd8ec77883b579d274d"
+  "sizeBytes": 56517233,
+  "version": "0.8.16",
+  "signature": "3a3c0d248ba99318959f559ae2b813517e517ab9f10a1ee07451e4de91cb88c76d63f1c2bcfaec5839337c118851d5737f3fcacc9f0106efdd3b6f1aa9b35066"
 }
