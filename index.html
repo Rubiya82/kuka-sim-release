@@ -41,6 +41,7 @@ p{margin:0 0 16px;max-width:42em}
 ul{padding-left:1.15em;margin:0 0 26px}
 li{margin:7px 0}
 .detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:56px}
+.detail.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .detail p{color:var(--soft);font-size:16px;margin:0}
 .band{background:var(--tint)}
 .band .row{gap:40px 72px;grid-template-columns:1fr 1fr}
@@ -52,7 +53,7 @@ code{font-family:Consolas,"D2Coding",monospace;font-size:.93em;background:#fff;b
 footer{border-top:1px solid var(--line);padding:36px 0 56px}
 @media(max-width:820px){
  body{font-size:16px} h1{margin-top:44px} section{padding:56px 0}
- .row,.band .row,.detail{grid-template-columns:minmax(0,1fr);gap:28px}
+ .row,.band .row,.detail,.detail.two{grid-template-columns:minmax(0,1fr);gap:28px}
  .stage{padding-bottom:0}.stage .pad{position:static;display:block;width:min(100%,430px);margin:24px auto 0;padding-bottom:32px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -95,9 +96,10 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px}
    </div>
    <img class="shot" src="images/fit.webp" width="1710" height="1105" loading="lazy" alt="공구를 플랜지에 맞추는 창. 그리퍼의 볼트 구멍 배열을 찾아 플랜지 중심에 붙였다">
   </div>
-  <div class="detail">
+  <div class="detail two">
    <div><h3>공구를 눌러서 붙이기</h3><p>STL이나 STEP 공구를 넣으면 볼트 구멍과 둥근 면을 찾아 줍니다. 원 중심을 눌러 플랜지에 맞추고 TCP도 정합니다.</p></div>
    <div><h3>충돌하면 멈춤</h3><p>로봇, 공구, 주변 설비가 닿으면 빨갛게 표시하고 멈춥니다. 정한 거리보다 가까워지면 닿기 전에 알리고, 어느 줄이었는지 남깁니다.</p></div>
+   <div><h3>움직임 다시 보기</h3><p>지나간 움직임을 막대로 넘기거나 천천히 재생합니다. 제어 주기마다 계산한 자세라서 화면이 끊겨도 빠지는 움직임이 없습니다.</p></div>
    <div><h3>부품 집기와 놓기</h3><p>그리퍼 출력에 따라 부품이 붙고 놓입니다. 집음 확인 입력도 저절로 켜져 프로그램이 이어집니다.</p></div>
   </div>
  </div>
