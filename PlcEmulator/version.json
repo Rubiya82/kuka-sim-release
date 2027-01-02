@@ -1,21 +1,21 @@
 {
-  "assetName": "PlcEmulator-0.8.17-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.17/PlcEmulator-0.8.17-win-x64.zip",
+  "assetName": "PlcEmulator-0.8.18-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.18/PlcEmulator-0.8.18-win-x64.zip",
   "exePath": "PlcEmulator.exe",
-  "exeSha256": "ca15a855cbed2aa6db55d2107ed0ef421bab76bff3ea5b2d07767622a0a3c2a4",
-  "exeSizeBytes": 61845424,
+  "exeSha256": "ce667b1f215aeeab50699dd30a3590c117f47669ee9cd3d87dc0a1b00666ba8b",
+  "exeSizeBytes": 61845438,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Warns before running where a LIN or CIRC would stop at a singularity or axis limit. Checked when you select a program, insert or change a form, or touch up a point; click an entry to go to its line.\n- Check any time with \"편집 → 경로 확인\" (Edit → Check path) on the pendant. It also tells whether the motion passes only in T1, and whether SLIN or SCIRC would pass.\n- Approximate positioning (CONT) and collisions are not considered. Lines whose start point is unknown, such as after a branch or call, are reported as not checked.\n\nPlcEmulator, Y200Client, EipEmulator\n- No functional changes.",
-    "ko": "KukaSim\n- LIN이나 CIRC가 특이점이나 축 한계에서 멈출 곳을 실행하기 전에 알려 줍니다. 프로그램을 선택할 때, 폼을 넣거나 바꿀 때, Touch Up 할 때 확인하고, 목록에서 누르면 그 줄로 갑니다.\n- 펜던트의 '편집 → 경로 확인'으로 언제든 확인할 수 있습니다. T1에서만 지나가는지, SLIN이나 SCIRC로 바꾸면 지나가는지도 알려 줍니다.\n- 근사 통과(CONT)와 충돌은 보지 않습니다. 조건문이나 호출 뒤처럼 앞 점을 알 수 없는 줄은 확인하지 못했다고 알립니다.\n\nPlcEmulator, Y200Client, EipEmulator\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- ANIN ON/OFF and ANOUT ON/OFF now run. Until now they were skipped with a warning. While on, the value is recalculated every 12 ms, honouring DELAY, MINIMUM and MAXIMUM.\n- $VEL_ACT, the speed of the tool tip, can be read, so programs that match dispensing to robot speed can be tested.\n- Values written to $ANOUT are limited to -1.0 to 1.0. A message is shown when the result of ANOUT ON exceeds this range.\n\nPlcEmulator, Y200Client, EipEmulator\n- No functional changes.",
+    "ko": "KukaSim\n- ANIN ON/OFF와 ANOUT ON/OFF를 실행합니다. 지금까지는 경고만 띄우고 건너뛰었습니다. 켜 두면 12 ms마다 값을 다시 구하고, DELAY, MINIMUM, MAXIMUM을 지킵니다.\n- 공구 끝의 빠르기 $VEL_ACT를 읽을 수 있습니다. 도포량을 로봇 속도에 맞추는 프로그램을 시험할 수 있습니다.\n- $ANOUT에 넣는 값을 -1.0~1.0에서 자릅니다. ANOUT ON의 결과가 이 범위를 넘으면 메시지로 알립니다.\n\nPlcEmulator, Y200Client, EipEmulator\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.17",
+  "releaseTag": "v0.8.18",
   "schemaVersion": 1,
-  "sha256": "54f66f2e3ce0272fc3fda150897bcfaedac88fdcdc527a0a99ff6563171c485a",
+  "sha256": "e36ddee166aec4e880ed114af4d9dee999d5ea4dcf1e528aea6e795e80769310",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56363874,
-  "version": "0.8.17",
-  "signature": "6064379f3bd86803dcbea5bc94486a5608021c02b5cbacb43ee31cd97c1dc257d62a67b24814e6981003ff9c98dc741a907a8d39343891bce728efafa286b0ca"
+  "sizeBytes": 56363892,
+  "version": "0.8.18",
+  "signature": "34a24417827526e850e12c7fbc0550e3c913006ed6b17f2ab142bca8ecb453439f08acf6deed157feacb9a218b9670cac26f273caf436508d58eb045d9f5bd06"
 }
