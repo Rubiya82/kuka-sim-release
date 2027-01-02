@@ -1,21 +1,21 @@
 {
-  "assetName": "PlcEmulator-0.8.16-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.16/PlcEmulator-0.8.16-win-x64.zip",
+  "assetName": "PlcEmulator-0.8.17-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.17/PlcEmulator-0.8.17-win-x64.zip",
   "exePath": "PlcEmulator.exe",
-  "exeSha256": "f1b8686dad9b62f7117c25a9a6b15038440215d7533784c5a332861192f84e52",
-  "exeSizeBytes": 61845431,
+  "exeSha256": "ca15a855cbed2aa6db55d2107ed0ef421bab76bff3ea5b2d07767622a0a3c2a4",
+  "exeSizeBytes": 61845424,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- Added \"다시 보기\" (Replay) below the 3D view: scrub through the recorded motion (at least the last 5 minutes) or play it at 0.05x to 2x. With several robots, all are shown at the same moment.\n- Replay shows the pose calculated in every control cycle, so intermediate motion can be checked step by step even when the screen stutters, for example over a remote connection.\n- Shows how many times per second the 3D view is redrawn, and warns when it is slow or the monitor is off.\n\nPlcEmulator, Y200Client, EipEmulator\n- No functional changes.",
-    "ko": "KukaSim\n- 3D 아래에 '다시 보기'가 생겼습니다. 지금까지의 움직임(최소 5분)을 막대로 넘기거나 0.05배~2배로 재생합니다. 로봇이 여러 대면 같은 시각의 모습을 함께 보여 줍니다.\n- 다시 보기는 제어 주기마다 계산한 자세를 보여 줍니다. 원격 접속처럼 화면이 끊기는 곳에서도 중간 움직임을 하나씩 확인할 수 있습니다.\n- 3D를 1초에 몇 번 새로 그리는지 보여 주고, 느리거나 모니터가 꺼져 있으면 알립니다.\n\nPlcEmulator, Y200Client, EipEmulator\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- Warns before running where a LIN or CIRC would stop at a singularity or axis limit. Checked when you select a program, insert or change a form, or touch up a point; click an entry to go to its line.\n- Check any time with \"편집 → 경로 확인\" (Edit → Check path) on the pendant. It also tells whether the motion passes only in T1, and whether SLIN or SCIRC would pass.\n- Approximate positioning (CONT) and collisions are not considered. Lines whose start point is unknown, such as after a branch or call, are reported as not checked.\n\nPlcEmulator, Y200Client, EipEmulator\n- No functional changes.",
+    "ko": "KukaSim\n- LIN이나 CIRC가 특이점이나 축 한계에서 멈출 곳을 실행하기 전에 알려 줍니다. 프로그램을 선택할 때, 폼을 넣거나 바꿀 때, Touch Up 할 때 확인하고, 목록에서 누르면 그 줄로 갑니다.\n- 펜던트의 '편집 → 경로 확인'으로 언제든 확인할 수 있습니다. T1에서만 지나가는지, SLIN이나 SCIRC로 바꾸면 지나가는지도 알려 줍니다.\n- 근사 통과(CONT)와 충돌은 보지 않습니다. 조건문이나 호출 뒤처럼 앞 점을 알 수 없는 줄은 확인하지 못했다고 알립니다.\n\nPlcEmulator, Y200Client, EipEmulator\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.16",
+  "releaseTag": "v0.8.17",
   "schemaVersion": 1,
-  "sha256": "41298c44df7fb8dc784367d84dc547dd6c9bb1dc5daa931dee576528fef197c1",
+  "sha256": "54f66f2e3ce0272fc3fda150897bcfaedac88fdcdc527a0a99ff6563171c485a",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56363894,
-  "version": "0.8.16",
-  "signature": "05e30905585ac3f67bc78e2e90af9bb670d5986d34f289bd061671bd78d35078c285d944c5bcf4a310bf7eadd6934cf2d9800d43149c85b74add438cfbe7aa7f"
+  "sizeBytes": 56363874,
+  "version": "0.8.17",
+  "signature": "6064379f3bd86803dcbea5bc94486a5608021c02b5cbacb43ee31cd97c1dc257d62a67b24814e6981003ff9c98dc741a907a8d39343891bce728efafa286b0ca"
 }
