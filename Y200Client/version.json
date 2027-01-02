@@ -1,21 +1,21 @@
 {
-  "assetName": "Y200Client-0.8.18-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.18/Y200Client-0.8.18-win-x64.zip",
+  "assetName": "Y200Client-0.8.19-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/kuka-sim-release/releases/download/v0.8.19/Y200Client-0.8.19-win-x64.zip",
   "exePath": "Y200Client.exe",
-  "exeSha256": "6c92964870f74ddfc4b15ca35c84d7c0e59d1eb44283c859efc8e695dcc9bf11",
-  "exeSizeBytes": 62004834,
+  "exeSha256": "eaec8eba254b03a88f3dc6048585494997b74ff6e5682fe5a7965e5574904bdf",
+  "exeSizeBytes": 62006696,
   "keyId": "kuka-sim-release-2026",
   "platform": "windows-x64",
   "published": true,
   "releaseNotes": {
-    "en": "KukaSim\n- ANIN ON/OFF and ANOUT ON/OFF now run. Until now they were skipped with a warning. While on, the value is recalculated every 12 ms, honouring DELAY, MINIMUM and MAXIMUM.\n- $VEL_ACT, the speed of the tool tip, can be read, so programs that match dispensing to robot speed can be tested.\n- Values written to $ANOUT are limited to -1.0 to 1.0. A message is shown when the result of ANOUT ON exceeds this range.\n\nPlcEmulator, Y200Client, EipEmulator\n- No functional changes.",
-    "ko": "KukaSim\n- ANIN ON/OFF와 ANOUT ON/OFF를 실행합니다. 지금까지는 경고만 띄우고 건너뛰었습니다. 켜 두면 12 ms마다 값을 다시 구하고, DELAY, MINIMUM, MAXIMUM을 지킵니다.\n- 공구 끝의 빠르기 $VEL_ACT를 읽을 수 있습니다. 도포량을 로봇 속도에 맞추는 프로그램을 시험할 수 있습니다.\n- $ANOUT에 넣는 값을 -1.0~1.0에서 자릅니다. ANOUT ON의 결과가 이 범위를 넘으면 메시지로 알립니다.\n\nPlcEmulator, Y200Client, EipEmulator\n- 바뀐 기능은 없습니다."
+    "en": "KukaSim\n- External axes (E1 to E6) can be jogged from the pendant. They are read from the project's $machine.dat, or set in the new \"외부 축\" (External axes) tab when the project has none. Axes set there are saved in the cell file.\n- Fixed LIN, SLIN and SPLINE jumping to the end point when only an external axis moves and the tool stands still.\n- External axis limits are checked, and $VEL_EXTAX and $ACC_EXTAX are honoured.\n- A linear track carrying the robot and a positioner turning the workpiece are not supported yet.\n\nPlcEmulator, Y200Client, EipEmulator\n- No functional changes.",
+    "ko": "KukaSim\n- 외부 축(E1~E6)을 펜던트에서 조그할 수 있습니다. 프로젝트의 $machine.dat에서 축을 읽고, 없으면 새 \"외부 축\" 탭에서 정합니다. 정한 축은 셀 파일에 저장됩니다.\n- 공구는 서 있고 외부 축만 움직이는 LIN, SLIN, SPLINE이 끝점으로 건너뛰던 문제를 고쳤습니다.\n- 외부 축의 한계를 확인하고 $VEL_EXTAX, $ACC_EXTAX를 따릅니다.\n- 주행축이 로봇을 싣고 가거나 포지셔너가 작업물을 돌리는 것은 아직 지원하지 않습니다.\n\nPlcEmulator, Y200Client, EipEmulator\n- 바뀐 기능은 없습니다."
   },
-  "releaseTag": "v0.8.18",
+  "releaseTag": "v0.8.19",
   "schemaVersion": 1,
-  "sha256": "51dda3c235dfd0e25ddd72eced4acdd705427f8bd19f2cc6291bd82cf6b85b9d",
+  "sha256": "55c8f14da3b7cb1af9aa69375e985a04fa9ddec4a697ce6f08636cb55902194e",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 56520926,
-  "version": "0.8.18",
-  "signature": "2651dbc6bb9cdfd8b9d9a41ecdc5ff35413e3a005e24bae3ea9b604590146b8721993e4cee59da3b8d9a26c46b38c7c21f5fd2ce921754d654e7a5c998f95103"
+  "sizeBytes": 56522816,
+  "version": "0.8.19",
+  "signature": "9af8814614b8feefd3be5b70b97b9694705a771c4c5cb946507553c00d8a4a4e16240e2d30b90d4c0d1c478c6b436698bfbb8a4498aaccd83b7b589aaed7aa14"
 }
